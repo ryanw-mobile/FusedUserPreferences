@@ -151,7 +151,6 @@ private fun ApplicationExtension.setupPackagingResourcesDeduplication() {
                 "META-INF/AL2.0",
                 "META-INF/LGPL2.1",
                 "META-INF/*.properties",
-                "/*.properties",
             ),
         )
     }
